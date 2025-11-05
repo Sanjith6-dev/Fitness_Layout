@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fitness Center Navbar</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg py-3">
+  <div class="container-fluid px-5">
+
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="Images/Logo.jpg" alt="Logo" width="145px"  height="115px" style="border-radius:60%" class="me-2">
+    </a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar Content -->
+    <div class="collapse navbar-collapse flex-column" id="navbarContent">
+
+      <!-- Row 1: Links + Icons -->
+      <div class="d-flex w-100 align-items-center justify-content-between flex-wrap">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 text-center">
+          <li class="nav-item"><a class="nav-link active" href="homepage.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="program.html">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="tracing.html">Tracking</a></li>
+          <li class="nav-item"><a class="nav-link" href="subscription.html">Subscriptions</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blogs</a></li>
+          <li class="nav-item"><a class="nav-link" href="Contact.html">Contact us</a></li>
+        </ul>
+      </div>
+
+      <!-- Row 2: Search bar centered below links -->
+      <div class="search d-flex justify-content-end w-100 mt-2 me-2">
+        <form class="search-box">
+          <input type="text" placeholder="Search programs">
+          <i class="fa-solid fa-magnifying-glass" style="font-size: 24px;"></i>
+        </form>
+      </div>
+      </div>
+
+      <!-- Icons -->
+        <div class="navbar-icons d-flex align-items-center ms-3">
+          <img src="Images/Nav-Profile.jpg" alt="Profile">
+          <a href="whishlist.html" style="color: black;"><i class="fa-regular fa-heart" style="margin-right: 20px;"></i></a>
+          <i class="fa-regular fa-bell"></i>
+        </div>
+
+  </div>
+</nav>
+
+
+   <!--Hero Section-->
+     <section class="hero-section">
+    <div class="overlay"></div>
+    <div class="hero-content container">
+      <h1 class="display-4 fw-bold mb-4">Transform Your Body</h1>
+      <h3 class="fw-semibold mb-5">Lead Your Life</h3>
+      <div class="hero-buttons d-flex flex-wrap justify-content-start mb-4">
+        <a href="#" class="btn btn-danger">Start Journey</a>
+        <a href="#" class="btn btn-outline-light" style="margin-right: 80px; font-size: 16px;">Enquiry<img src="Images/Arrow.png" alt="arrow" style="margin-left: 10px;"></a>
+
+        <div class="rating">
+        <div class="avatars d-flex align-items-center">
+          <img src="Images/profile1.jpg" alt="profile1">
+          <img src="Images/profile2.jpg" alt="profile2">
+          <img src="Images/profile3.jpg" alt="profile3">
+          <img src="Images/profile4.jpg" alt="profile4">
+          <img src="Images/profile5.png" alt="profile5">
+        </div>
+        <div class="ms-3 text-start">
+          <h5 class="mb-0">4.9k Ratings+</h5>
+          <small>Trusted by 50k customers</small>
+        </div>
+      </div>
+      </div>
+
+      <p class="hero-para">
+        A personalized fitness journey designed to help you build strength, burn fat, 
+        and boost confidence — with expert trainers, proven programs, and real results.
+      </p>
+    </div>
+    </section>
+
+    <!--Why Choose Us-->
+     <section class="container py-5 text-center mb-4">
+    <h2 style="margin-bottom: 50px;">Why Choose Us</h2>
+    <div class="row justify-content-center g-5">
+      
+      <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+        <div class="card choose-card">
+          <img src="Images/choose-1.jpg" class="card-img-top" alt="Expert Trainers">
+          <div class="card-body">
+            <h6 class="mb-0 fw-semibold">Expert Trainers</h6>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+        <div class="card choose-card">
+          <img src="Images/choose-2.jpg" class="card-img-top" alt="Flexible Options">
+          <div class="card-body">
+            <h6 class="mb-0 fw-semibold">Flexible Options</h6>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+        <div class="card choose-card">
+          <img src="Images/choose-3.jpg" class="card-img-top" alt="Cutting-Edge Tracking">
+          <div class="card-body">
+            <h6 class="mb-0 fw-semibold">Cutting-Edge Tracking</h6>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+        <div class="card choose-card">
+          <img src="Images/choose-4.jpg" class="card-img-top" alt="Community Support">
+          <div class="card-body">
+            <h6 class="mb-0 fw-semibold">Community Support</h6>
+          </div>
+        </div>
+      </div>
+    </div>
+    </section>
+
+     <!--About-Us-->
+     <div class="about-section">
+    <div class="row align-items-center">
+      <!-- Left: Image -->
+      <div class="col-md-6 mb-4 mb-md-0">
+        <img src="Images/about.jpg" alt="About Us" class="img-rounded">
+      </div>
+
+      <!-- Right: Text -->
+      <div class="col-md-6">
+        <h2 class="center-text fw-bold mb-3">About us</h2>
+        <p class="about-text">
+          we’re passionate about helping you become the strongest version of yourself.
+          With certified trainers, science-backed programs, and a community that motivates
+          you every step of the way, we make fitness simple, accessible, and effective — for everyone.
+        </p>
+      </div>
+    </div>
+    </div>
+
+    <!--Popular Programs-->
+    <div class="container py-5">
+    <h2 class="section-title1">Popular Programs</h2>
+
+    <div class="row gy-4">
+      <!-- Card 1 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card program-card position-relative p-3">
+          <span class="heart-icon">❤</span>
+          <h6 class="text-center mt-2 fw-semibold">Yoga for Beginners</h6>
+          <p class="text-center text-muted">6 weeks</p>
+          <img src="Images/program-1.jpg" class="card-img-top mx-auto" alt="Yoga">
+          <div class="card-body text-center">
+            <p>Improve Flexibility</p>
+            <p class="trainer">Trainer : Thompson</p>
+            <p class="price">Rupees: 2500/Month</p>
+            <button class="btn btn-start">Start now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card program-card position-relative p-3">
+          <span class="heart-icon">❤</span>
+          <h6 class="text-center mt-2 fw-semibold">HIIT & Cross fit</h6>
+          <p class="text-center text-muted">6 weeks</p>
+          <img src="Images/program-2.jpg" class="card-img-top mx-auto" alt="HIIT">
+          <div class="card-body text-center">
+            <p>Improve Flexibility</p>
+            <p class="trainer">Trainer : Thompson</p>
+            <p class="price">Rupees: 2500/Month</p>
+            <button class="btn btn-start">Start now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card program-card position-relative p-3">
+          <span class="heart-icon">❤</span>
+          <h6 class="text-center mt-2 fw-semibold">Nutrition for Beginners</h6>
+          <p class="text-center text-muted">6 weeks</p>
+          <img src="Images/program-3.jpg" class="card-img-top mx-auto" alt="Nutrition">
+          <div class="card-body text-center">
+            <p>Improve Flexibility</p>
+            <p class="trainer">Trainer : Thompson</p>
+            <p class="price">Rupees: 2500/Month</p>
+            <button class="btn btn-start">Start now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card program-card position-relative p-3">
+          <span class="heart-icon">❤</span>
+          <h6 class="text-center mt-2 fw-semibold">Cardio</h6>
+          <p class="text-center text-muted">6 weeks</p>
+          <img src="Images/program-4.jpg" class="card-img-top mx-auto" alt="Cardio">
+          <div class="card-body text-center">
+            <p>Improve Flexibility</p>
+            <p class="trainer">Trainer : Thompson</p>
+            <p class="price">Rupees: 2500/Month</p>
+            <button class="btn btn-start">Start now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+   </div>
+
+      <!--Subscription-->
+      <section class="container py-5 text-center">
+    <h2 class="fw-bold mb-5">Subscription</h2>
+
+    <div class="row g-5 justify-content-between">
+
+      <!-- Basic Plan -->
+      <div class="col-md-3 col-sm-10">
+        <div class="plan-card p-4 shadow-sm">
+          <h4 class="plan-header">Basic Plan</h4>
+          <p class="price mt-2">$7/Mon</p>
+          <button class="btn btn-dark btn-trial mb-3">No Free Trial</button>
+          <ul class="feature-list text-start">
+            <li><i class="fa-solid fa-circle-check" style="color: #04ca50;"></i> Limited Access only</li>
+            <li><i class="fa-solid fa-circle-xmark" style="color: #f70202;"></i> Group challenges</li>
+            <li><i class="fa-solid fa-circle-xmark" style="color: #f70202;"></i> All Resources</li>
+            <li><i class="fa-solid fa-circle-xmark" style="color: #f70202;"></i> Nutrition tracking</li>
+            <li><i class="fa-solid fa-circle-xmark" style="color: #f70202;"></i> Trainer support</li>
+          </ul>
+          <div class="d-flex justify-content-between mt-4">
+            <button class="btn btn-subscribe">Subscribe Now</button>
+            <button class="btn btn-outline-secondary btn-sm">View detail</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Premium Plan -->
+      <div class="col-md-3 col-sm-10">
+        <div class="plan-card p-4 shadow-sm">
+          <h4 class="plan-header">Premium Plan</h4>
+          <p class="price text-primary mt-2">$39/Mon</p>
+          <button class="btn btn-primary btn-trial mb-3">14 Days Free Trial</button>
+          <ul class="feature-list text-start">
+            <li><i class="fa-solid fa-circle-check" style="color: #04ca50;"></i> Access to advanced workouts</li>
+            <li><i class="fa-solid fa-circle-check" style="color: #04ca50;"></i> Group challenges</li>
+            <li><i class="fa-solid fa-circle-check" style="color: #04ca50;"></i> All Resources</li>
+            <li><i class="fa-solid fa-circle-check" style="color: #04ca50;"></i> Nutrition tracking</li>
+            <li><i class="fa-solid fa-circle-check" style="color: #04ca50;"></i> Trainer support</li>
+          </ul>
+          <div class="d-flex justify-content-between mt-4">
+            <button class="btn btn-subscribe">Subscribe Now</button>
+            <button class="btn btn-outline-secondary btn-sm">View detail</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Standard Plan -->
+      <div class="col-md-3 col-sm-10">
+        <div class="plan-card p-4 shadow-sm">
+          <h4 class="plan-header">Standard Plan</h4>
+          <p class="price text-danger mt-2">$19/Mon</p>
+          <button class="btn btn-danger btn-trial mb-3">7 Days Free Trial</button>
+          <ul class="feature-list text-start">
+            <li><i class="fa-solid fa-circle-check" style="color: #04ca50;"></i> Access to advanced workouts</li>
+            <li><i class="fa-solid fa-circle-check" style="color: #04ca50;"></i> Group challenges</li>
+            <li><i class="fa-solid fa-circle-xmark" style="color: #f70202;"></i> All Resources</li>
+            <li><i class="fa-solid fa-circle-xmark" style="color: #f70202;"></i> Nutrition tracking</li>
+            <li><i class="fa-solid fa-circle-xmark" style="color: #f70202;"></i> Trainer support</li>
+          </ul>
+          <div class="d-flex justify-content-between mt-4">
+            <button class="btn btn-subscribe">Subscribe Now</button>
+            <button class="btn btn-outline-secondary btn-sm">View detail</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+    <!--Trainer-->
+    <div class="container py-5">
+    <h2>Our Trainers</h2>
+    <div class="row g-5">
+
+      <div class="col-md-5 col-lg-3">
+        <div class="trainer-card">
+          <img src="Images/Trainer-1.jpg" alt="Emma Thompson">
+          <div class="trainer-name">Emma Thompson</div>
+          <div class="trainer-info">
+            <p><span>Specialty:</span> Nutrition & Weight Loss</p>
+            <p><span>Certifications:</span> ACE Certified Specialist</p>
+            <p><span>Experience:</span> 7 years in nutrition + training</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-5 col-lg-3">
+        <div class="trainer-card">
+          <img src="Images/Trainer-2.jpg" alt="John Carter">
+          <div class="trainer-name">John Carter</div>
+          <div class="trainer-info">
+            <p><span>Specialty:</span> Yoga & Mindfulness</p>
+            <p><span>Certifications:</span> Yoga Alliance RYT-100</p>
+            <p><span>Experience:</span> 6 years in holistic wellness</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-5 col-lg-3">
+        <div class="trainer-card">
+          <img src="Images/Trainer-3.jpg" alt="Sophiya Mart">
+          <div class="trainer-name">Sophiya Mart</div>
+          <div class="trainer-info">
+            <p><span>Specialty:</span> Nutrition & Weight Loss</p>
+            <p><span>Certifications:</span> ACE Certified Specialist</p>
+            <p><span>Experience:</span> 7 years in nutrition + training</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-5 col-lg-3">
+        <div class="trainer-card">
+          <img src="Images/Trainer-4.jpg" alt="David Thompson">
+          <div class="trainer-name">David Thompson</div>
+          <div class="trainer-info">
+            <p><span>Specialty:</span> HIIT & Cross Fit</p>
+            <p><span>Certifications:</span> Cross Fit Level 2 Coach</p>
+            <p><span>Experience:</span> 10 years in functional fitness</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+     <!--Questions-->
+    <div class="container-fulid">
+    <h2 class="faq-title">Frequently Asked Questions (FAQ)</h2>
+
+    <div class="accordion faq-section" id="faqAccordion">
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingOne">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+            1. Do I need to be fit before joining?
+          </button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Not at all! Our programs are designed for all levels — from beginners to advanced athletes. Trainers adjust workouts based on your ability.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingTwo">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+            2. What types of classes do you offer?
+          </button>
+        </h2>
+        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            We offer a wide range: HIIT, Strength Training, Yoga, Pilates, CrossFit, Spin, Zumba, Boxing, and more.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingThree">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+            3. Can I try a class before committing?
+          </button>
+        </h2>
+        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Yes! We offer a free trial class so you can experience our workouts before signing up.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingFour">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+            4. What equipment do I need for online classes?
+          </button>
+        </h2>
+        <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Most classes require just a mat and comfortable workout gear. Some strength classes may recommend dumbbells or resistance bands.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!--Footer-->
+  <footer class="container-fluid">
+  <div class="container">
+    <div class="row text-center text-md-start align-items-start">
+      
+      <!-- Logo -->
+      <div class="col-md-2 mb-4">
+        <img src="Images/Logo.jpg" alt="Fitness Logo" class="img-fluid footer-logo rounded-circle">
+      </div>
+
+      <!-- About Us -->
+      <div class="col-md-2 mb-4">
+        <h5>About Us</h5>
+        <a href="#">Who We Are</a>
+        <a href="#">Our Mission</a>
+        <a href="#">How It Works</a>
+        <a href="#">Success</a>
+        <a href="#">Courses</a>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-2 mb-4">
+        <h5>Quick Links</h5>
+        <a href="#">Browse</a>
+        <a href="#">Packages</a>
+        <a href="#">Categories</a>
+        <a href="#">Support</a>
+        <a href="#">Blog</a>
+      </div>
+
+      <!-- Features -->
+      <div class="col-md-2 mb-4">
+        <h5>Feature</h5>
+        <a href="#">HIIT</a>
+        <a href="#">Strength Yoga</a>
+        <a href="#">Cardio</a>
+        <a href="#">Cycling</a>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-2 mb-4">
+        <h5>Contact & Social</h5>
+        <p class="mb-1">123 Saik Street, Chennai, TN</p>
+        <p class="mb-1">+91 7867980688</p>
+        <p>Fitness@fitnesscenter.com</p>
+
+      </div>
+
+       <!-- Logo -->
+      <div class="col-md-2 mb-4">
+        <img src="Images/footer_image.jpg" alt="Fitness Logo" class="img-fluid footer-logo rounded-circle">
+
+      <h6 class="follow mt-3 fw-bold mt-5">Follow Us On :</h6>
+        <div class="social-icons mt-2">
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-google"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+        </div>
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer-bottom mt-1">
+      <p>© 2025 Fitness Center. All rights reserved.</p>
+      <p><a href="#" class="fw-bold">Terms & Conditions | Privacy Policy</a></p>
+    </div>
+  </div>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
